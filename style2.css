@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #ccc;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #111;
+  box-sizing: border-box;
+  padding: 20px 5px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.logo {
+  text-align: left;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.menu {
+  text-align: right;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+.btn:hover{
+  background: #d8ff6e;
+  border: 2px solid #ff0000;
+}
+.menu li {
+  display: inline;  
+  margin-right: 15px;
+}
+.menu a {
+  text-decoration: none;
+  color: #fff;
+  display: inline;
+  font-size: 14px;
+  list-style: none;
+  border-radius: 15px;
+}
